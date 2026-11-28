@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="dsm">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1768e8">
+  <meta name="description" content="Digital Sportsman — connected tools for outdoor experience operators.">
+  <title>Digital Sportsman | Make room for the experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#1768e8;--accent2:#74a9ff;--soft:#eaf2ff;--ink:#101a2b;--muted:#647187;--paper:#fff;--mist:#f3f6fa;--night:#091629;--line:#dfe6ef;--font:"DM Sans",sans-serif;--display:"Manrope",sans-serif;--max:1240px}
+    html[data-brand="dsw"]{--accent:#e52b91;--accent2:#ff8bc6;--soft:#fff0f7;--night:#210d20}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+    .announcement{background:var(--night);color:#c7d2e2;padding:10px 20px;text-align:center;font-size:10px;letter-spacing:.16em;text-transform:uppercase}.announcement b{color:#fff}
+    header{height:84px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(18px);border-bottom:1px solid rgba(223,230,239,.85)}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:11px;min-width:205px}.brand-symbol{width:39px;height:39px;display:grid;place-items:center;background:var(--accent);color:white;font:800 15px var(--display);letter-spacing:-.08em;clip-path:polygon(0 0,100% 0,100% 76%,76% 100%,0 100%)}.brand-word{font:800 15px/.98 var(--display);letter-spacing:-.055em}.brand-word small{display:block;margin-top:5px;color:var(--accent);font:700 8px var(--font);letter-spacing:.22em}.brand-logo{display:block;width:auto;height:39px;max-width:205px;object-fit:contain}
+    .links{display:flex;align-items:center;gap:27px;font-size:12px;font-weight:700;color:#344158}.links a{transition:color .2s}.links a:hover{color:var(--accent)}.nav-right{display:flex;align-items:center;gap:13px}.switch{display:flex;padding:4px;background:#f0f3f7;border:1px solid #e4e9f0;border-radius:99px}.switch button{border:0;background:transparent;padding:8px 12px;border-radius:99px;color:#68758a;font-size:10px;font-weight:800;letter-spacing:.08em;cursor:pointer}.switch button[aria-pressed="true"]{background:var(--accent);color:white;box-shadow:0 4px 12px #14243b24}.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:15px 19px;background:var(--accent);color:#fff;border:1px solid var(--accent);font-size:11px;font-weight:800;letter-spacing:.03em;transition:.2s}.button:hover{transform:translateY(-2px);box-shadow:0 12px 25px #17243a24}.button.dark{background:var(--night);border-color:var(--night)}.button.ghost{background:transparent;color:white;border-color:#ffffff70}.arrow{font-size:17px;line-height:0}.menu{display:none;border:0;background:none;font-size:25px}
+    .hero{position:relative;background:var(--night) url("bg-hero-2.jpg") center 48%/cover no-repeat;color:white;min-height:690px;overflow:hidden;isolation:isolate}.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#071426 0%,#071426d9 35%,#07142666 68%,#0714261a 100%)}.hero:after{content:"";position:absolute;z-index:-1;right:-190px;top:-260px;width:680px;height:680px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 70px #ffffff08,0 0 0 140px #ffffff06}
+    .hero-inner{padding:105px 0 110px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.kicker{display:flex;align-items:center;gap:12px;color:var(--accent2);font-size:10px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.kicker:before{content:"";width:30px;height:2px;background:currentColor}.hero h1{max-width:740px;margin:26px 0 22px;font:800 clamp(52px,6.5vw,86px)/.96 var(--display);letter-spacing:-.075em}.hero h1 span{color:var(--accent2)}.hero-copy{max-width:525px;color:#c7d2e1;font-size:15px;line-height:1.85}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.hero-note{margin-top:54px;display:flex;gap:25px;flex-wrap:wrap;color:#b8c4d5;font-size:10px}.hero-note span{display:flex;align-items:center;gap:8px}.hero-note i{width:6px;height:6px;border-radius:50%;background:var(--accent2)}
+    .hero-art{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center}.orbit{position:absolute;width:380px;height:380px;border:1px solid #ffffff26;border-radius:50%}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff1b;border-radius:50%;inset:38px}.orbit:after{inset:82px}.experience-card{position:relative;width:min(100%,430px);padding:30px;background:#ffffff0e;border:1px solid #ffffff32;backdrop-filter:blur(15px);box-shadow:0 28px 70px #0005}.experience-top{display:flex;justify-content:space-between;align-items:center;color:#d5dfec;font-size:9px;letter-spacing:.13em;text-transform:uppercase}.live-dot{width:7px;height:7px;border-radius:50%;background:#79e0b1;display:inline-block;margin-right:7px}.experience-photo{height:245px;margin:22px 0 18px;position:relative;overflow:hidden}.experience-photo img{width:100%;height:100%;object-fit:cover}.photo-caption{position:absolute;left:14px;bottom:13px;color:white;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.experience-bottom{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.experience-bottom div{border-top:1px solid #ffffff38;padding-top:12px}.experience-bottom b{display:block;font:700 13px var(--display);color:white}.experience-bottom small{display:block;margin-top:4px;color:#aebbd0;font-size:9px}.orbit-label{position:absolute;right:-4px;bottom:-18px;background:var(--accent);color:white;padding:14px 17px;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-4deg)}
+    .intro-strip{border-bottom:1px solid var(--line);background:#fff}.strip-inner{min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:28px}.strip-label{max-width:170px;color:#8a96a8;font-size:9px;font-weight:800;letter-spacing:.16em;line-height:1.6;text-transform:uppercase}.industries{display:flex;align-items:center;justify-content:space-between;gap:25px;flex:1}.industries span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;line-height:1;color:#344158}.industries span:before{content:"";display:block;flex:0 0 auto}.industries .fishing{font:800 12px var(--display);letter-spacing:.13em;color:#174e79}.industries .fishing:before{width:7px;height:7px;border-radius:50%;background:#21a7b5;box-shadow:4px 0 0 -1px #174e79}.industries .marinas{font:italic 700 16px Georgia,serif;letter-spacing:-.04em;color:#267e9a}.industries .marinas:before{width:10px;height:10px;border:1.5px solid currentColor;border-radius:50%;box-shadow:inset 0 0 0 2px white,inset 0 0 0 3px currentColor}.industries .tours{font:800 12px var(--display);letter-spacing:.2em;color:#bb6d36}.industries .tours:before{width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid #e6a14a}.industries .campgrounds{font:800 10px var(--display);letter-spacing:.1em;color:#456b45}.industries .campgrounds:before{width:12px;height:15px;background:linear-gradient(to bottom,#456b45 0 70%,transparent 70%);clip-path:polygon(50% 0,100% 58%,69% 58%,94% 82%,58% 82%,58% 100%,42% 100%,42% 82%,6% 82%,31% 58%,0 58%)}.industries .rentals{font:800 11px var(--display);letter-spacing:.09em;color:#5a6070;border:1px solid #cfd5dc;padding:8px 10px}.industries .rentals:before{width:3px;height:12px;background:#d18b4d}
+    section{scroll-margin-top:100px}.section{padding:112px 0}.section-kicker{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.section-title{font:800 clamp(37px,4.8vw,59px)/1.02 var(--display);letter-spacing:-.07em;margin:17px 0 19px}.section-intro{max-width:620px;color:var(--muted);font-size:14px;line-height:1.85}.platform{display:grid;grid-template-columns:.82fr 1.18fr;gap:80px;align-items:center}.platform-copy .section-intro{max-width:450px}.capabilities{margin-top:35px;display:grid;gap:22px}.capability{display:grid;grid-template-columns:43px 1fr;gap:15px}.cap-icon{width:42px;height:42px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-size:17px}.capability h3{margin:1px 0 6px;font:800 14px var(--display);letter-spacing:-.03em}.capability p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+    .product-stage{background:#eef2f7;padding:25px;position:relative;min-height:475px;overflow:hidden}.product-stage:before{content:"";position:absolute;right:-80px;top:-110px;width:330px;height:330px;border-radius:50%;background:var(--soft)}.app-window{position:relative;background:white;box-shadow:0 24px 65px #12233a20;border:1px solid #dfe5ed}.app-bar{height:43px;display:flex;align-items:center;gap:6px;padding:0 16px;border-bottom:1px solid #e9edf2}.app-bar i{width:7px;height:7px;background:#d4dbe5;border-radius:50%}.app-label{margin-left:auto;color:#9aa5b5;font-size:8px;letter-spacing:.13em;text-transform:uppercase}.app-layout{display:grid;grid-template-columns:130px 1fr;min-height:340px}.app-side{background:#f8fafc;border-right:1px solid #edf0f4;padding:20px 14px}.app-logo{font:800 10px var(--display);letter-spacing:-.04em;margin-bottom:26px}.side-item{padding:9px 8px;margin:4px 0;color:#8b96a7;font-size:8px}.side-item.active{background:var(--soft);color:var(--accent);font-weight:800}.app-main{padding:22px 23px}.app-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.app-heading b{font:800 14px var(--display)}.app-heading span{font-size:8px;color:#8c98a9}.app-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.app-card{border:1px solid #e8edf3;padding:13px 11px;min-height:72px}.app-card small{display:block;color:#9aa5b5;font-size:8px}.app-card b{display:block;margin-top:9px;font:800 12px var(--display);color:#253248}.app-board{margin-top:14px;border:1px solid #e8edf3;padding:16px}.board-head{display:flex;justify-content:space-between;color:#45536a;font-size:9px;font-weight:800}.board-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:15px}.board-grid span{height:35px;background:#f1f4f8}.board-grid span:nth-child(3n){background:var(--soft);border-bottom:2px solid var(--accent)}.board-grid span:nth-child(7n){background:#e7edf5}.stage-caption{position:absolute;bottom:0;left:0;background:var(--night);color:white;padding:15px 20px;font-size:9px;letter-spacing:.13em;text-transform:uppercase}.stage-caption b{color:var(--accent2)}
+    .serve{background:var(--mist)}.section-heading-row{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:43px}.section-heading-row .section-intro{max-width:390px}.serve-grid{display:grid;grid-template-columns:1.12fr .88fr .88fr;gap:14px}.serve-card{position:relative;min-height:420px;background:#15243a;color:white;overflow:hidden}.serve-card:nth-child(2),.serve-card:nth-child(3){min-height:360px;margin-top:60px}.serve-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.serve-card:hover img{transform:scale(1.05)}.serve-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071426d9 0%,#07142600 76%)}.serve-content{position:absolute;z-index:2;left:25px;right:25px;bottom:26px}.serve-content small{color:var(--accent2);font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.serve-content h3{font:800 27px var(--display);letter-spacing:-.06em;margin:9px 0}.serve-content p{max-width:300px;color:#d4ddeb;font-size:11px;line-height:1.7;margin:0}
+    .products{background:var(--night);color:white;position:relative;overflow:hidden}.products:after{content:"DS";position:absolute;right:2%;top:-120px;color:#ffffff06;font:800 440px var(--display);letter-spacing:-.12em;pointer-events:none}.products .section-intro{color:#aab8cc}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px;position:relative;z-index:1}.product-tile{border:1px solid #ffffff24;padding:25px 21px;min-height:230px;background:#ffffff08;transition:.25s}.product-tile:hover{transform:translateY(-5px);border-color:var(--accent2);background:#ffffff10}.tile-no{color:var(--accent2);font:800 10px var(--display);letter-spacing:.12em}.product-tile h3{font:800 19px var(--display);letter-spacing:-.05em;margin:40px 0 10px}.product-tile p{margin:0;color:#aab8cc;font-size:11px;line-height:1.75}.product-foot{display:flex;justify-content:space-between;align-items:center;margin-top:35px;color:#d9e2ee;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.product-foot span:last-child{font-size:18px;color:var(--accent2)}
+    .pricing{background:var(--soft)}.pricing-inner{display:grid;grid-template-columns:1fr auto;gap:50px;align-items:center}.pricing-inner .section-title{max-width:650px}.pricing-note{max-width:260px;border-left:2px solid var(--accent);padding:8px 0 8px 22px;color:#536178;font-size:12px;line-height:1.8}.pricing-note b{display:block;color:var(--ink);font:800 14px var(--display);margin-bottom:7px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}.about-photo{height:500px;position:relative}.about-photo img{width:100%;height:100%;object-fit:cover}.about-photo:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--accent);z-index:-1}.about-copy p{color:var(--muted);font-size:13px;line-height:1.9}.about-points{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin:28px 0}.about-points div{border-top:1px solid var(--line);padding-top:13px}.about-points b{display:block;font:800 14px var(--display)}.about-points span{color:var(--muted);font-size:10px}
+    .closing{background:var(--accent);color:white;padding:74px 0}.closing-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.closing .section-kicker{color:#ffffffbd}.closing h2{max-width:730px;margin:13px 0 0;font:800 clamp(35px,4.8vw,58px)/1.02 var(--display);letter-spacing:-.07em}.closing .button{background:white;border-color:white;color:var(--night);white-space:nowrap}
+    footer{background:#071222;color:white;padding:60px 0 25px}.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:45px;padding-bottom:45px}.footer-about p{max-width:280px;color:#91a0b5;font-size:11px;line-height:1.8;margin-top:18px}.footer-col b{display:block;font:800 11px var(--display);margin:5px 0 17px}.footer-col a{display:block;color:#91a0b5;font-size:10px;margin:12px 0}.footer-col a:hover{color:white}.footer-bottom{border-top:1px solid #ffffff1c;padding-top:20px;display:flex;justify-content:space-between;color:#75859b;font-size:9px}
+    @media(max-width:1050px){.links{gap:15px}.brand{min-width:auto}.nav-right>.button{display:none}.hero-inner{gap:25px}.platform{gap:40px}.product-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:760px){.wrap{width:calc(100% - 36px)}header{height:72px}.nav{gap:10px}.brand-symbol{width:34px;height:34px}.brand-logo{height:34px;max-width:170px}.brand-word{font-size:13px}.links{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:22px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.switch button{padding:7px 9px}.hero{min-height:auto}.hero-inner{padding:75px 0 90px;grid-template-columns:1fr;gap:25px}.hero h1{font-size:clamp(49px,12vw,72px)}.hero-art{min-height:380px}.orbit{width:310px;height:310px}.experience-card{max-width:390px;padding:20px}.experience-photo{height:185px}.strip-inner{padding:24px 0;align-items:flex-start;flex-direction:column}.industries{width:100%;flex-wrap:wrap;justify-content:flex-start;gap:15px 25px}.section{padding:78px 0}.platform,.about-grid{grid-template-columns:1fr;gap:38px}.product-stage{min-height:390px;padding:14px}.app-layout{grid-template-columns:95px 1fr;min-height:300px}.app-main{padding:15px}.app-side{padding:15px 9px}.section-heading-row{display:block}.section-heading-row .section-intro{margin-top:15px}.serve-grid{grid-template-columns:1fr;gap:14px}.serve-card,.serve-card:nth-child(2),.serve-card:nth-child(3){min-height:310px;margin:0}.product-grid{grid-template-columns:1fr 1fr}.product-tile{min-height:210px;padding:20px 16px}.pricing-inner{grid-template-columns:1fr;gap:20px}.pricing-note{max-width:100%}.about-photo{height:360px;margin-right:15px}.closing-inner{align-items:flex-start;flex-direction:column}.footer-top{grid-template-columns:1fr 1fr;gap:30px}.footer-about{grid-column:1/-1}}
+    @media(max-width:420px){.nav-right{gap:5px}.switch button{font-size:9px;padding:7px}.hero-actions .button{width:100%}.hero-note{gap:13px}.experience-bottom{gap:6px}.experience-bottom b{font-size:11px}.app-side{display:none}.app-layout{grid-template-columns:1fr}.product-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column;gap:10px}}
+    .cap-icon{background:transparent;border-left:2px solid var(--accent);border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--accent);font:italic 700 15px Georgia,serif;letter-spacing:-.04em}
+    .laptop-frame{position:relative;padding:11px 11px 24px;background:linear-gradient(145deg,#24344d,#111c2f);border-radius:15px 15px 7px 7px;box-shadow:0 5px 0 #aab6c5,0 14px 28px #12233a26}.laptop-frame .product-stage{border-radius:3px}.laptop-frame:after{content:"";position:absolute;left:50%;bottom:9px;transform:translateX(-50%);width:62px;height:4px;border-radius:4px;background:#62728a}
+    .serve-card:nth-child(3){min-height:320px;margin-top:100px}
+    @media(max-width:760px){.serve-card:nth-child(3){min-height:310px;margin:0}}
+    .about-photo video{width:100%;height:100%;object-fit:cover}
+    :root{--products-watermark:url("logo-watermark2b.png")}
+    html[data-brand="dsw"]{--products-watermark:url("logo-watermark1b.png")}
+    .products:after{content:"";position:absolute;left:50%;right:auto;top:50%;width:400px;height:400px;transform:translate(-50%,-50%);background:var(--products-watermark) center/contain no-repeat;opacity:.12;pointer-events:none;z-index:0}
+    .products>.wrap{position:relative;z-index:1}
+    @media(max-width:760px){.products:after{width:280px;height:280px}}
+  </style>
+</head>
+<body>
+  <div class="announcement"><b>Digital Sportsman</b> &nbsp; / &nbsp; Technology that gives the outdoors room to thrive</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Digital Sportsman home">
+        <img class="brand-logo" data-brand-logo src="blue-logo.png" alt="Digital Sportsman logo">
+      </a>
+      <nav class="links" id="mainNav" aria-label="Main navigation">
+        <a href="#platform">Platform</a><a href="#serve">Who We Serve</a><a href="#pricing">Pricing</a><a href="#products">Products</a><a href="#about">About</a>
+      </nav>
+      <div class="nav-right">
+        <div class="switch" role="group" aria-label="Switch brand">
+          <button type="button" data-brand="dsm" aria-pressed="true">DSM</button>
+          <button type="button" data-brand="dsw" aria-pressed="false">DSW</button>
+        </div>
+        <a class="button" href="#contact">Let's talk <span class="arrow">↗</span></a>
+        <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div>
+          <div class="kicker">The business behind the great outdoors</div>
+          <h1>Make room for <span>the experience.</span></h1>
+          <p class="hero-copy">The best outdoor experiences feel effortless. Behind them, there’s a business to run. Bring bookings, customer relationships and day-to-day operations into a more connected rhythm—with technology built around the way outdoor operators work.</p>
+          <div class="hero-actions"><a class="button" href="#contact">Discover what’s possible <span class="arrow">↗</span></a><a class="button ghost" href="#platform">Explore the platform <span class="arrow">↓</span></a></div>
+          <div class="hero-note"><span><i></i>Bookings & reservations</span><span><i></i>Customer relationships</span><span><i></i>Operational insight</span></div>
+        </div>
+        <div class="hero-art" aria-label="Outdoor experience preview">
+          <div class="orbit"></div>
+          <div class="experience-card">
+            <div class="experience-top"><span>Designed around your operation</span><span><i class="live-dot"></i>Connected</span></div>
+            <div class="experience-photo"><img src="inzet-2.PNG" alt="Outdoor adventure landscape"><div class="photo-caption">The experience starts here</div></div>
+            <div class="experience-bottom"><div><b>Bookings</b><small>Guest reservations</small></div><div><b>Operations</b><small>People & resources</small></div><div><b>Relationships</b><small>Customer journeys</small></div></div>
+          </div>
+          <div class="orbit-label">One connected platform</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="intro-strip"><div class="wrap strip-inner"><div class="strip-label">For the people who bring the outdoors to life</div><div class="industries"><span class="fishing">FISHING</span><span class="marinas">MARINAS</span><span class="tours">TOURS</span><span class="campgrounds">CAMPGROUNDS</span><span class="rentals">RENTALS</span></div></div></div>
+
+    <section class="section" id="platform">
+      <div class="wrap platform">
+        <div class="platform-copy">
+          <div class="section-kicker">The platform</div>
+          <h2 class="section-title">Less time coordinating. More time doing.</h2>
+          <p class="section-intro">Your business has a lot of moving parts. Digital Sportsman brings essential workflows closer together, helping your team see what’s happening and keep the experience moving.</p>
+          <div class="capabilities">
+            <div class="capability"><div class="cap-icon">01</div><div><h3>Make every booking count</h3><p>Bring reservations, availability, payments and guest details into a clearer booking journey.</p></div></div>
+            <div class="capability"><div class="cap-icon">02</div><div><h3>Build lasting customer relationships</h3><p>Connect customer information with CRM, marketing and follow-up communication.</p></div></div>
+            <div class="capability"><div class="cap-icon">03</div><div><h3>See the bigger picture</h3><p>Bring operational information and reporting together to support more informed decisions.</p></div></div>
+          </div>
+        </div>
+        <div class="laptop-frame">
+          <div class="product-stage">
+          <div class="app-window">
+            <div class="app-bar"><i></i><i></i><i></i><span class="app-label">Platform experience / illustrative interface</span></div>
+            <div class="app-layout">
+              <aside class="app-side"><div class="app-logo">YOUR BUSINESS</div><div class="side-item active">Overview</div><div class="side-item">Reservations</div><div class="side-item">Customers</div><div class="side-item">Resources</div><div class="side-item">Marketing</div><div class="side-item">Reports</div></aside>
+              <div class="app-main">
+                <div class="app-heading"><b>At a glance</b><span>Workspace preview</span></div>
+                <div class="app-cards"><div class="app-card"><small>Reservations</small><b>Stay in view</b></div><div class="app-card"><small>Customers</small><b>Know your guests</b></div><div class="app-card"><small>Resources</small><b>Keep aligned</b></div></div>
+                <div class="app-board"><div class="board-head"><span>Plan the moving parts</span><span>Schedule view</span></div><div class="board-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="stage-caption"><b>Product concept</b> &nbsp; / &nbsp; Interface illustration, not live product data</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section serve" id="serve">
+      <div class="wrap">
+        <div class="section-heading-row"><div><div class="section-kicker">Who we serve</div><h2 class="section-title">Different adventures.<br>One shared ambition.</h2></div><p class="section-intro">Whether guests arrive by boat, trail or tour bus, your operation deserves tools that understand the work behind the experience.</p></div>
+        <div class="serve-grid">
+          <article class="serve-card"><img src="fishing.jfif" alt="Fishing boat on open water"><div class="serve-content"><small>On the water</small><h3>Fishing & Charters</h3><p>Coordinate trips, schedules, crews and the details that make a day on the water memorable.</p></div></article>
+          <article class="serve-card"><img src="marina-rentals.jpg" alt="Marina and boats on the water"><div class="serve-content"><small>At the harbor</small><h3>Marinas & Rentals</h3><p>Bring reservations and resources into a more connected view.</p></div></article>
+          <article class="serve-card"><img src="destination.jpg" alt="Wildlife and scenic outdoor destination"><div class="serve-content"><small>Out in the world</small><h3>Tours & Experiences</h3><p>Make it easier to manage the journey from first interest to lasting memory.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="wrap">
+        <div class="section-kicker">The product ecosystem</div>
+        <h2 class="section-title">The right tools.<br>Working better together.</h2>
+        <p class="section-intro">A connected set of capabilities to support the customer journey and the work happening behind the scenes.</p>
+        <div class="product-grid">
+          <article class="product-tile"><div class="tile-no">01 / COMMERCE</div><h3>Online Booking</h3><p>Help guests discover availability, reserve experiences and complete their booking.</p><div class="product-foot"><span>Guest journey</span><span>↗</span></div></article>
+          <article class="product-tile"><div class="tile-no">02 / OPERATIONS</div><h3>Resource Management</h3><p>Coordinate the people, equipment and schedules that keep an operation moving.</p><div class="product-foot"><span>Daily operations</span><span>↗</span></div></article>
+          <article class="product-tile"><div class="tile-no">03 / RELATIONSHIPS</div><h3>CRM & Marketing</h3><p>Keep customer information connected and create more meaningful follow-up.</p><div class="product-foot"><span>Customer growth</span><span>↗</span></div></article>
+          <article class="product-tile"><div class="tile-no">04 / INTELLIGENCE</div><h3>AI & Reporting</h3><p>Make business information easier to understand and put to work.</p><div class="product-foot"><span>Better decisions</span><span>↗</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="wrap pricing-inner">
+        <div><div class="section-kicker">A better fit for your operation</div><h2 class="section-title">Your business isn’t one-size-fits-all. Your platform shouldn’t be either.</h2><p class="section-intro">Tell us how your operation works, what you need to connect and where you want to go next. We’ll help you explore the right approach.</p></div>
+        <div class="pricing-note"><b>Let’s talk about your setup.</b>Connect with the team to discuss your business, priorities and platform needs. <br><br><a href="#contact" style="color:var(--accent);font-weight:800">Start a conversation ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-photo"><video controls preload="none" poster="clip-master-2.PNG" aria-label="Digital Sportsman about video"><source src="video-about-2.mp4" type="video/mp4">Your browser does not support HTML video.</video></div>
+        <div class="about-copy"><div class="section-kicker">Built around the real work</div><h2 class="section-title">We take the business behind the adventure seriously.</h2><p>Outdoor experiences are made by people who know their places, their guests and their craft. But delivering those experiences takes planning, coordination and care at every step.</p><p>Digital Sportsman is focused on the tools behind that work—helping outdoor operators connect the details, support their teams and make more room for the experiences that matter.</p><div class="about-points"><div><b>Connected workflows</b><span>Bring key tasks closer together</span></div><div><b>Clearer operations</b><span>Keep the moving parts in view</span></div><div><b>Customer focus</b><span>Support every guest journey</span></div><div><b>Room to grow</b><span>Build around your business</span></div></div><a class="button" href="#contact">Meet the platform <span class="arrow">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="closing" id="contact"><div class="wrap closing-inner"><div><div class="section-kicker">Your next chapter starts here</div><h2>Spend less time managing the details. Make more room for the experience.</h2></div><a class="button" href="mailto:hello@digitalsportsman.com?subject=Digital%20Sportsman%20-%20Let%27s%20talk">Let’s talk <span class="arrow">↗</span></a></div></section>
+  </main>
+
+  <footer><div class="wrap"><div class="footer-top">
+    <div class="footer-about"><a class="brand" href="#home"><img class="brand-logo" data-brand-logo="footer" src="blue-white-logo.png" alt="Digital Sportsman logo"></a><p>Connected tools for the people who make outdoor experiences happen.</p></div>
+    <div class="footer-col"><b>Platform</b><a href="#platform">Overview</a><a href="#products">Online Booking</a><a href="#products">CRM & Marketing</a><a href="#products">AI & Reporting</a></div>
+    <div class="footer-col"><b>Who We Serve</b><a href="#serve">Fishing & Charters</a><a href="#serve">Marinas & Rentals</a><a href="#serve">Tours & Experiences</a></div>
+    <div class="footer-col"><b>Company</b><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+  </div><div class="footer-bottom"><span>© 2026 Digital Sportsman. All rights reserved.</span><span>DSM / DSW — One platform, two brand expressions.</span></div></div></footer>
+
+  <script>
+    // Brand switcher: shared structure, distinct DSM blue and DSW pink identity.
+    const brandButtons = document.querySelectorAll('[data-brand]');
+    function setBrand(brand){
+      document.documentElement.dataset.brand = brand;
+      brandButtons.forEach(button => {
+        const active = button.dataset.brand === brand;
+        button.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-brand-logo]').forEach(logo => {
+        const isFooter = logo.dataset.brandLogo === 'footer';
+        logo.src = isFooter
+          ? (brand === 'dsw' ? 'pink-white-logo.jpg' : 'blue-white-logo.png')
+          : (brand === 'dsw' ? 'pink-logo.png' : 'blue-logo.png');
+        logo.alt = brand === 'dsw' ? 'Digital Sportsman DSW logo' : 'Digital Sportsman DSM logo';
+      });
+      document.querySelector('meta[name="theme-color"]').content = brand === 'dsw' ? '#e52b91' : '#1768e8';
+    }
+    brandButtons.forEach(button => button.addEventListener('click', () => setBrand(button.dataset.brand)));
+
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const nav = document.getElementById('mainNav');
+    menuBtn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }));
+  </script>
+</body>
+</html>
